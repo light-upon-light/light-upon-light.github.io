@@ -149,7 +149,7 @@ Any human-authorship explanation must account for all of these features together
 
 ## The Book
 
-This chapter argues that the Qur'an could not have been authored by anyone but God, given all of its miraculous qualities. Those qualities are presented below, in sections grouped by theme.
+This chapter argues that the Qur'an could not have been authored by anyone but God, given the cumulation of its remarkable qualities, which are presented below in sections grouped by theme.
 
 The argument on this page is cumulative; no individual point is presented as a standalone proof. Considered together, however, they form a case for the Qur'an's miraculous nature and the authenticity of the Prophet's mission.
 <!-- The Qur'an presents a remarkable convergence of signs pointing to its divine origin. Its mode of revelation, a literary character that its first and most capable audience could not answer, and intricate composition stand alongside the historical and natural knowledge preserved in its text, the numerical patterns running through it, its fulfilled predictions, extraordinary preservation, depth of guidance, and its relationship with the Messenger ﷺ. Taken together, they form a powerful and comprehensive case that the Qur'an is what it declares itself to be: revelation from God. -->
