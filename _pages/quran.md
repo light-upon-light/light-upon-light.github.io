@@ -1070,6 +1070,8 @@ These patterns are especially remarkable in light of how the Qur'an was revealed
 
     A series of numerical relationships involving 19 then appears in the surrounding passage and elsewhere in the Qur'an:
 
+    * The complete Qur'an contains 114 chapters = 19 × 6.
+    * The opening formula “In the name of God, the Most Compassionate, the Most Merciful” contains 19 Arabic letters in its standard written consonantal form. It stands at the beginning of 113 chapters and is missing only from chapter 9. Chapter 27 then contains it a second time within the text itself, in the letter sent by Solomon in verse 27:30, so the formula occurs 114 times = 19 × 6, exactly matching the number of chapters. Counting inclusively from chapter 9, where it is missing, through chapter 27, where it occurs twice, gives exactly 19 chapters.
     * From the beginning of Sūrat al-Muddaththir to the word “nineteen” in 74:30 are 95 words = 19 × 5.
     * The Arabic letters from the beginning of the chapter through the word “nineteen” number 361 = 19 × 19.
     * The first 19 verses of Sūrat al-Muddaththir contain 57 words = 19 × 3.
@@ -1078,13 +1080,11 @@ These patterns are especially remarkable in light of how the Qur'an was revealed
     * The remaining verses of Sūrat al-ʿAlaq contain 209 letters = 19 × 11.
     * The complete Sūrat al-ʿAlaq contains 19 verses and 285 letters = 19 × 15.
     * Sūrat al-ʿAlaq is chapter 96 of 114, making it the 19th chapter when counted from the end of the Qur'an.
-    * The complete Qur'an contains 114 chapters = 19 × 6.
-    * The opening formula “In the name of God, the Most Compassionate, the Most Merciful” contains 19 written Arabic letters and occurs 114 times = 19 × 6.
     * Some Qur'anic chapters begin with isolated Arabic letters, recited as individual letter names rather than as ordinary words, whose precise meaning the text does not explain. Sūrat Maryam is itself chapter 19 and begins with five such letters: *kāf-hā-yā-ʿayn-ṣād*. Those five letters occur 798 times = 19 × 42 throughout the chapter.
     * Seven consecutive chapters, 40–46, begin with the same isolated letters *Ḥā Mīm*. Across those seven chapters, the letters *ḥā* and *mīm* occur 2,147 times = 19 × 113.
     * Only two chapters have the letter *qāf* among their isolated opening letters: Sūrat al-Shūrā (42) and Sūrat Qāf (50). Each contains 57 occurrences of *qāf* = 19 × 3, giving 114 = 19 × 6 between them.
 
-    > What makes these relationships especially notable is that 19 is not merely a number selected afterward because some quantities happen to be divisible by it. The Qur'an itself singles the number out and immediately states that its appointment serves as a test connected with certainty, doubt, and increased faith. The same number then recurs in the structure surrounding that statement, the first revealed passage, the Qur'an's chapter count, its recurring opening formula, and chapters marked by particular isolated opening letters.
+    > What makes these relationships especially notable is that 19 is not merely a number selected afterward because some quantities happen to be divisible by it. The Qur'an itself singles the number out and immediately states that its appointment serves as a test connected with certainty, doubt, and increased faith. The same number then recurs in the Qur'an's chapter count, its recurring opening formula, the structure surrounding that statement, the first revealed passage, and chapters marked by particular isolated opening letters.
     {: .gloss }
 
 1. **The middle of Sūrat al-Baqarah** — Sūrat al-Baqarah, the Qur'an's longest chapter, contains 286 verses, which divide exactly into two groups of 143 verses.
@@ -1094,12 +1094,6 @@ These patterns are especially remarkable in light of how the Qur'an was revealed
 <div class="read-more read-more--tail" markdown="1">
 
 {: start="8"}
-1. **The opening formula and the Qur'an's 114 chapters** — The Qur'an opens almost every chapter with the formula “In the name of God, the Most Compassionate, the Most Merciful.” This formula is commonly called the *basmalah*.
-
-    It stands at the beginning of 113 of the Qur'an's 114 chapters; chapter 9 is the sole exception. Chapter 27 then contains the complete formula once more within the text itself, in the letter sent by Solomon in verse 27:30. The formula therefore occurs 114 times in total—exactly matching the Qur'an's 114 chapters.
-
-    The formula is also connected with the number 19. In its standard written consonantal form, it contains 19 Arabic letters, while 114 = 19 × 6. Counting inclusively from chapter 9, where the opening formula is missing, through chapter 27, where it occurs an additional time, also gives 19 chapters.
-
 1. **“Say” and “they said”** — The Qur'an repeatedly issues the command *qul* [say], a distinctive feature by which God instructs the Prophet Muhammad ﷺ how to answer questions, objections, or claims. It also repeatedly introduces the speech of others with *qālū* [they said].
 
     The exact form *qul* occurs 332 times, and the exact form *qālū* also occurs 332 times.
