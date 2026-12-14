@@ -13,10 +13,13 @@ and markup is in `_notes/guides/formatting_guide.md`.
 
 Write the way a careful, knowledgeable person explains what they found to an
 intelligent stranger across a table: someone sceptical, new to the subject, who
-owes you nothing and can stop reading at any point. Most sentences in that kind
-of writing simply state a fact or take one step in the reasoning, in ordinary
-words. A sentence stands out only when what it says is striking. The register is
-dignified and plain: serious about the subject, free of slang and hype, and
+owes you nothing and can stop reading at any point. The prose is clear,
+articulate but plain, natural, precise, polished, confident, and easy to read
+and follow. Each sentence is well built and finished: its parts sit in a natural
+order, it flows into the next, and nothing in it is awkward or rough. It does
+this in ordinary words; most sentences simply state a fact or take one step in
+the reasoning, and a sentence stands out only when what it says is striking. The
+register is dignified: serious about the subject, free of slang and hype, and
 worded the way that person would say it aloud.
 
 ## What good prose here does
