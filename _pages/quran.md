@@ -62,7 +62,7 @@ Its eloquence and architecture
 {: .group-label }
 
 - Prophet Muhammad ﷺ had no previous career or training as a poet, writer, or literary figure.
-- Yet from the outset, he recited a text that admirers and opponents alike regarded as the summit of Arabic eloquence, by a far margin.
+- Yet from the outset, he recited a text that admirers and opponents alike regarded as the summit of Arabic eloquence, far above any other work in the language.
 - It challenged its enemies, the Arabs of its time—at the height of their mastery of Arabic—to produce anything comparable, and the challenge went unanswered.
 - It contains an intricate literary architecture that runs throughout its composition, despite being revealed under these conditions.
 - It contains striking numerical patterns, despite being revealed under these conditions.
@@ -115,11 +115,11 @@ The Qur'an and the life of Prophet Muhammad ﷺ together form a cumulative case 
 
 **The Qur'an**
 
-The Qur'an was delivered through public oral recitation over twenty-three years by a man who could neither read nor write and had no prior literary career. Its passages came separately, often in response to unforeseen events and outside their final order, without the ordinary process of private drafting and revision.
+The Qur'an was delivered through public oral recitation over twenty-three years by a man who could neither read nor write and had no prior literary career. It was revealed passage by passage, often in response to unforeseen events and outside its final order, without the ordinary process of private drafting and revision.
 
 Yet admirers and opponents alike have regarded it as the summit of Arabic eloquence, in a mode of expression that is neither prose nor poetry and was previously unknown to the language. It challenged the Arabs, at the height of their mastery of Arabic, to produce a single comparable chapter with any help they could find. They had the skill and every motive to answer, yet the early record preserves their accusations of magic, poetry, and madness rather than a rival text.
 
-Its composition is equally difficult to reconcile with those conditions. Material revealed years apart forms coherent chapters, many arranged in ring composition, a balanced structure in which the beginning and end correspond and the center carries special emphasis. Its voice remained constant through twenty-three years of changing circumstances, and it is recognizably distinct from the Prophet's ﷺ own speech as preserved in hadith, the reports of his sayings.
+Despite being revealed piecemeal, the Qur'an is tightly composed. Passages revealed years apart form coherent chapters, many arranged in ring composition, a balanced structure in which the beginning and end correspond and the center carries special emphasis. Its voice remained constant through twenty-three years of changing circumstances, and it is recognizably distinct from the Prophet's ﷺ own speech as preserved in hadith, the reports of his sayings.
 
 It made predictions that could have failed. After a devastating Roman defeat, it declared that the Romans would be victorious within *biḍʿ sinīn*, meaning three to nine years. Jerusalem fell in 614, and Emperor Heraclius defeated a Persian army in 622, eight years later. It also condemned Abū Lahab, one of the Prophet's ﷺ fiercest enemies, while he was still alive. He had years in which an outward profession of faith could have been used to mock the revelation, yet he died an enemy of Islam.
 
@@ -219,7 +219,7 @@ The Qur'an's literary miracle extends far beyond beauty of expression. Its inimi
 
     </div>
 
-1. Prophet Muhammad ﷺ was not known before revelation as a poet, writer, or literary figure. He had produced no poetry, books, or other literary works, and had no known training or apprenticeship in composition. Yet when revelation began, he began publicly reciting the undisputed zenith of arabic literature.
+1. Prophet Muhammad ﷺ was not known before revelation as a poet, writer, or literary figure. He had produced no poetry, books, or other literary works, and had no known training or apprenticeship in composition. Yet when revelation began, he began publicly reciting a book that is considered the undisputed zenith of Arabic literature.
 
    Al-Walīd ibn al-Mughīrah, a leading opponent of the Prophet ﷺ who was highly regarded for his knowledge of Arabic poetry, reportedly said after hearing the Qur'an: “By God, the speech which he utters is sweet and graceful ... it has the upper hand and nothing has the upper hand over it.” He nevertheless refused to accept the Prophet's message and later had to resort to calling the Qur'an magic.
 
@@ -816,7 +816,7 @@ Divine guidance therefore extends across human history and beyond the figures th
 
 The Qur'an repeatedly directs human beings to the natural world as evidence of God's wisdom and power: the heavens and earth, rain, animals, human development, day and night, winds, seas, mountains, and the origins and fragility of life.
 
-It also describes features of that world with remarkable precision, including observations whose significance became clearer only with later scientific knowledge. Some examples follow.
+It also describes many of these phenomena with remarkable precision, including observations whose significance became clearer only with later scientific knowledge. This section presents several of them.
 
 {% include yt-embed.html url="https://youtu.be/DoP6Ft-VE70" title="Are there scientific miracles in the Qur'an?" %}
 
@@ -1331,7 +1331,7 @@ The Qur'an makes bold predictions, delivered in circumstances where their fulfil
 
 The Qur'an also contains fulfilled predictions about identifiable people and events.
 
-1. **The Roman recovery** — The Qur'an declared that the Romans, after suffering a devastating defeat, would in turn be victorious within *biḍʿ sinīn* [three to nine years]. The Byzantine-Sasanian war is independently documented. After catastrophic Byzantine losses, including Jerusalem in 614, Emperor Heraclius opened his counter-offensive in 622 and defeated a Persian army in Asia Minor that same year, eight years after Jerusalem fell. The turning point came within the stated period, and by 628 Persia had been forced to terms.
+1. **The Roman recovery** — The Qur'an declared that the Romans, after suffering a devastating defeat, would in turn be victorious within *biḍʿ sinīn* [three to nine years]. Independent historical sources record that after catastrophic Byzantine losses, including Jerusalem in 614, Emperor Heraclius opened his counter-offensive in 622 and defeated a Persian army in Asia Minor that same year, eight years after Jerusalem fell. The turning point came within the stated period, and by 628 Persia had been forced to terms.
 
     > "The Romans have been defeated in a nearby land. Yet following their defeat, they will triumph within three to nine years. The ˹whole˺ matter rests with Allah before and after ˹victory˺. And on that day the believers will rejoice." (**Sūrat al-Rūm 30:2–4**)
     >
@@ -1478,13 +1478,13 @@ These teachings join patience and hope to the duty to relieve suffering and resi
     > <div dir="rtl" lang="ar" class="quran-arabic">﴿أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ ۝١ فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ ۝٢ وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ ۝٣﴾ <span class="ayah-ref">سُورَةُ المَاعُونِ</span></div>
     {: .quote }
 
-1. It gives a single life the weight of all humanity. To kill one person unjustly is as though one had killed all, and to save one is as though one had saved all.
+1. It gives a single life the weight of all humanity: unjustly killing one person is like killing everyone, and saving one is like saving everyone.
     > "That is why We ordained for the Children of Israel that whoever takes a life—unless as a punishment for murder or mischief in the land—it will be as if they killed all of humanity; and whoever saves a life, it will be as if they saved all of humanity." (**Sūrat al-Māʾidah 5:32**)
     >
     > <div dir="rtl" lang="ar" class="quran-arabic">﴿مِنْ أَجْلِ ذَٰلِكَ كَتَبْنَا عَلَىٰ بَنِىٓ إِسْرَٰٓءِيلَ أَنَّهُۥ مَن قَتَلَ نَفْسًۢا بِغَيْرِ نَفْسٍ أَوْ فَسَادٍ فِى ٱلْأَرْضِ فَكَأَنَّمَا قَتَلَ ٱلنَّاسَ جَمِيعًا وَمَنْ أَحْيَاهَا فَكَأَنَّمَآ أَحْيَا ٱلنَّاسَ جَمِيعًا﴾ <span class="ayah-ref">[سُورَةُ المَائـِدَةِ: ٣٢]</span></div>
     {: .quote }
 
-1. It requires justice even against one's own feelings and interests. Hatred of a people does not excuse wronging them, and testimony must be honest even against oneself, one's parents, close relatives, or one's own people.
+1. It requires justice even against one's own feelings and interests. Hatred of a people does not excuse wronging them, and a believer must testify truthfully even against themselves, their parents, their close relatives, or their own people.
     > "O believers! Stand firm for Allah and bear true testimony. Do not let the hatred of a people lead you to injustice. Be just! That is closer to righteousness. And be mindful of Allah. Surely Allah is All-Aware of what you do." (**Sūrat al-Māʾidah 5:8**)
     >
     > <div dir="rtl" lang="ar" class="quran-arabic">﴿يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ بِٱلْقِسْطِ ۖ وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ عَلَىٰٓ أَلَّا تَعْدِلُوا۟ ۚ ٱعْدِلُوا۟ هُوَ أَقْرَبُ لِلتَّقْوَىٰ ۖ وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ ۝٨﴾ <span class="ayah-ref">سُورَةُ المَائـِدَةِ</span></div>
@@ -1546,7 +1546,7 @@ These teachings join patience and hope to the duty to relieve suffering and resi
     {: .quote }
     </div>
 
-1. It grounds morality in accountability before God. A person may think they have escaped a wrong because no outward consequences follow, but in the Qur'an every deed has consequences, in the hidden spiritual order of this life as well as the next. What a person does comes back to them unless they turn to God and make amends. Repentance erases sins entirely, and even turns evil deeds into good ones.
+1. It grounds morality in accountability before God. A person may believe they got away with a wrong because nothing visible came of it, but in the Qur'an every deed has consequences. Some come in this life, in the state of a person's heart and in the world around them, and the rest come in the next. What a person does comes back to them unless they turn to God and make amends. Repentance erases sins entirely, and even turns evil deeds into good ones.
     > "So whoever does an atom's weight of good will see it. And whoever does an atom's weight of evil will see it." (**Sūrat al-Zalzalah 99:7–8**)
     >
     > <div dir="rtl" lang="ar" class="quran-arabic">﴿فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُۥ ۝٧ وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُۥ ۝٨﴾ <span class="ayah-ref">سُورَةُ الزَّلۡزَلَةِ</span></div>
@@ -1697,7 +1697,7 @@ The Qur'an's relationship to the Messenger ﷺ is itself one of the clearest sig
 
     In Sūrat ʿAbasa 80:1–10 he is corrected for turning away from a blind believer while addressing influential Meccan leaders. In 9:43 he is questioned for granting permission too readily. In 66:1 he is asked why he prohibited for himself what God had made lawful. In 18:23–24 he is corrected for speaking confidently about what he would do the next day.
 
-    > These corrections were not hidden in private records; they became part of the Qur'an itself, recited publicly in worship for all time. The man accused of inventing the revelation faithfully transmitted verses that corrected and disciplined him before his own followers.
+    > These corrections were not hidden in private records; they became part of the Qur'an itself, recited publicly in worship for all time. Prophet Muhammad ﷺ faithfully transmitted verses that corrected and disciplined him before his own followers.
     {: .gloss }
 
 1. The Qur'an is strikingly non-autobiographical. Muhammad ﷺ is the human messenger through whom the entire text comes, yet the Qur'an does not read like his memoir.
@@ -1715,7 +1715,7 @@ The Qur'an's relationship to the Messenger ﷺ is itself one of the clearest sig
 ### <span class="num-section">14<span class="num-dot">.</span></span> What Non-Muslim Scholars Have Said
 {: #outside-appraisals }
 
-The Qur'an's extraordinary character has been recognized not only by Muslims. Arabists, translators, historians, Christian scholars, and major European literary figures, approaching it from outside the Muslim tradition, have repeatedly remarked on its unique literary form, rhetorical power, beauty, influence, and resistance to translation. Their judgments are especially striking because many of these writers did not accept the Qur'an's claim to divine revelation, and some were openly critical of Islam in other respects.
+Many non-Muslim writers have also recognized the Qur'an's extraordinary character. Arabists, translators, historians, Christian scholars, and major European literary figures have repeatedly remarked on its unique literary form, rhetorical power, beauty, influence, and resistance to translation. Their judgments are especially striking because many of these writers did not accept the Qur'an's claim to divine revelation, and some were openly critical of Islam in other respects.
 
 1. **E. H. Palmer**, Cambridge Arabist and translator of the Qur'an for Oxford's *Sacred Books of the East*, wrote that:
    > “the best of Arab writers has never succeeded in producing anything equal in merit to the Qur'an itself”
@@ -1798,7 +1798,7 @@ That agreement is particularly striking because these writers were not simply re
 ### <span class="num-section">15<span class="num-dot">.</span></span> The Cumulative Case
 {: #quran-cumulative-case }
 
-The case for the Qur'an's divine origin rests on the extraordinary convergence of its features under the conditions in which it emerged. Over twenty-three years it was recited publicly, piecemeal, and often outside its final order, through a man who could neither read nor write and had no prior literary career, in response to events he could not control. Yet the completed text:
+The case for the Qur'an's divine origin comes from the extraordinary convergence of its features under the conditions in which it emerged. Over twenty-three years it was recited publicly, piecemeal, and often outside its final order, through a man who could neither read nor write and had no prior literary career, in response to events he could not control. Yet the completed text:
 
 * sustains a distinctive and recognizable literary voice across more than 600 pages of recited text;
 * belongs to neither Arabic prose nor Arabic poetry but to a mode of expression the language had not seen before, treated by admirers and opponents alike as the summit of Arabic eloquence;
@@ -1838,12 +1838,12 @@ The Qur'an's own explanation accounts for that convergence directly: it is revel
 
 The Qur'an cannot be separated from the man who delivered it. Its extraordinary qualities came through a man whose character, life, and message were themselves extraordinary, and the two lines of evidence reinforce one another. Taken together, they point overwhelmingly toward the same conclusion: that Prophet Muhammad ﷺ was what he claimed to be—a true prophet of God.
 
-His life presents a remarkable case of its own. He was known for his integrity, endured years of persecution and sacrifice for his message, and lived according to what he preached. The teachings and example he left behind transformed Arabia and shaped the lives of generations after him. His life was also preserved in extraordinary detail and rigor through reports from his family, companions, servants, followers, and even opponents.
+His life is evidence in its own right. He was known for his integrity, endured years of persecution and sacrifice for his message, and lived according to what he preached. The teachings and example he left behind transformed Arabia and shaped the lives of generations after him. His life was also preserved in extraordinary detail and rigor through reports from his family, companions, servants, followers, and even opponents.
 
 ### Was Muhammad ﷺ Truly a Prophet?
 {: #was-muhammad-truly-a-prophet }
 
-Broadly speaking, Prophet Muhammad ﷺ's life can be explained in only five ways. He was a conscious fraud, sincerely mistaken, inspired by an evil source, turned into a prophet by later legend, or he was what he claimed to be: a messenger of God. His life, his message, and the historical record make the first four explanations increasingly difficult to sustain.
+Broadly speaking, Prophet Muhammad ﷺ's life can be explained in only five ways. He was a conscious fraud, sincerely mistaken, inspired by an evil source, turned into a prophet by later legend, or he was what he claimed to be: a messenger of God. Each of the first four conflicts with his life, his message, or the historical record.
 
 ### <span class="num-section">1<span class="num-dot">.</span></span> The Fraud Hypothesis
 {: #the-fraud-hypothesis }
