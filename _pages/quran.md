@@ -1059,42 +1059,43 @@ These patterns are especially remarkable in light of how the Qur'an was revealed
     > Though the grammatical wording varies from passage to passage, each one explicitly describes the heavens as seven.
     {: .src }
 
-1. **The number 19** — The Qur'an itself points to the number 19, and the same number recurs throughout its structure. Sūrat al-Muddaththir describes the guardians appointed over Hell and then states:
+1. **The number 19** — The Qur'an singles out the number 19 by name, and the same number recurs throughout its structure. Sūrat al-Muddaththir describes the guardians appointed over Hell and then states:
 
     > “Over it are nineteen [angels].” (**Sūrat al-Muddaththir 74:30**)
     >
     > <div dir="rtl" lang="ar" class="quran-arabic">﴿عَلَيْهَا تِسْعَةَ عَشَرَ ۝٣٠﴾ <span class="ayah-ref">سُورَةُ المُدَّثِّرِ</span></div>
     {: .quote }
 
-    The next verse explains that God appointed angels as the guardians and made their number a *test*, so that the People of the Scripture may attain certainty, the believers may increase in faith, and neither group may doubt (74:31).
+    The next verse adds that God appointed angels as the guardians and made their number a *test*, so that the People of the Scripture may attain certainty, the believers may increase in faith, and neither group may doubt (74:31). This is unusual: here the Qur'an comments on a number it gives and says the number itself was chosen for a purpose.
 
-    The Qur'an's chapter count and its opening formula both involve 19:
+    A series of numerical relationships involving 19 then appears in the surrounding passage and elsewhere in the Qur'an:
 
-    * The Qur'an contains 114 chapters = 19 × 6.
-    * The opening formula “In the name of God, the Most Compassionate, the Most Merciful” contains 19 Arabic letters in its standard written consonantal form. It opens 113 chapters and is missing only from chapter 9, while chapter 27 contains it a second time within its text, in the letter Solomon sent (27:30). The formula therefore occurs 114 times = 19 × 6, matching the number of chapters.
-    * Counting inclusively from chapter 9, where the formula is missing, through chapter 27, where it occurs twice, gives exactly 19 chapters.
+    Across the whole Qur'an:
 
-    The passage in Sūrat al-Muddaththir that names the number contains further multiples of 19:
+    * The Qur'an has 114 chapters = 19 × 6.
+    * The opening formula “In the name of God, the Most Compassionate, the Most Merciful” has 19 Arabic letters in its standard written consonantal form. It opens every chapter except chapter 9, and chapter 27 contains it a second time, in Solomon's letter (27:30). It therefore occurs 114 times = 19 × 6, the same as the number of chapters.
+    * From chapter 9, where the formula is missing, to chapter 27, where it occurs twice, is exactly 19 chapters, counting both.
 
-    * From the beginning of the chapter to the word “nineteen” in 74:30 there are 95 words = 19 × 5.
-    * The same stretch contains 361 letters = 19 × 19.
-    * The first 19 verses of the chapter contain 57 words = 19 × 3.
-    * Verse 74:31, which explains why the number was appointed, also contains 57 words = 19 × 3.
+    In Sūrat al-Muddaththir, around the verse that names the number:
 
-    The first passage revealed to the Prophet Muhammad ﷺ is generally identified as the opening five verses of Sūrat al-ʿAlaq, 96:1–5. That chapter follows the same pattern:
+    * From the start of the chapter to the word “nineteen” in 74:30 there are 95 words = 19 × 5 and 361 letters = 19 × 19.
+    * The chapter's first 19 verses contain 57 words = 19 × 3.
+    * Verse 74:31, which gives the reason for the number, also contains 57 words = 19 × 3.
 
-    * Its first five verses contain 19 words and 76 letters = 19 × 4.
-    * Its remaining verses contain 209 letters = 19 × 11.
-    * The complete chapter contains 19 verses and 285 letters = 19 × 15.
-    * It is chapter 96 of 114, which makes it the 19th chapter counted from the end of the Qur'an.
+    In Sūrat al-ʿAlaq, whose first five verses are generally identified as the first revelation to Prophet Muhammad ﷺ:
 
-    Some chapters begin with isolated Arabic letters, recited as individual letter names rather than as ordinary words, whose precise meaning the text does not explain. Within those chapters, the letters also occur in multiples of 19:
+    * The first five verses contain 19 words and 76 letters = 19 × 4.
+    * The remaining verses contain 209 letters = 19 × 11.
+    * The whole chapter has 19 verses and 285 letters = 19 × 15.
+    * It is chapter 96 of 114, the 19th counted from the end of the Qur'an.
 
-    * Sūrat Maryam, itself chapter 19, begins with five such letters: *kāf-hā-yā-ʿayn-ṣād*. They occur 798 times in the chapter = 19 × 42.
-    * Chapters 40–46, seven in a row, all begin with *Ḥā Mīm*. Across those seven chapters, *ḥā* and *mīm* occur 2,147 times = 19 × 113.
-    * Only two chapters include *qāf* among their opening letters: Sūrat al-Shūrā (42) and Sūrat Qāf (50). Each contains *qāf* 57 times = 19 × 3, so together they contain 114 = 19 × 6.
+    In chapters that open with isolated letters, which are recited as letter names rather than words and whose meaning the Qur'an does not explain:
 
-    > The number 19 was not picked afterward because some totals happen to divide by it. The Qur'an itself names the number and calls its appointment a test bearing on certainty, doubt, and faith.
+    * Sūrat Maryam, itself chapter 19, opens with *kāf-hā-yā-ʿayn-ṣād*. These five letters occur 798 times in the chapter = 19 × 42.
+    * Chapters 40–46, seven in a row, open with *Ḥā Mīm*. Across them, *ḥā* and *mīm* occur 2,147 times = 19 × 113.
+    * Only Sūrat al-Shūrā (42) and Sūrat Qāf (50) include *qāf* among their opening letters. Each contains *qāf* 57 times = 19 × 3, together 114 = 19 × 6.
+
+    > The number was not picked afterward to fit totals that happen to divide by it: the Qur'an names 19 and gives a reason for it, in a passage that itself contains several of these multiples.
     {: .gloss }
 
 1. **The middle of Sūrat al-Baqarah** — Sūrat al-Baqarah, the Qur'an's longest chapter, contains 286 verses, which divide exactly into two groups of 143 verses.
