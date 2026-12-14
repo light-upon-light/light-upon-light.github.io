@@ -11,22 +11,23 @@ and markup is in `_notes/guides/formatting_guide.md`.
 
 ## The target
 
-Write the way a careful, knowledgeable person writes when explaining to an
-intelligent stranger what they found: someone sceptical, new to the subject, who
-owes you nothing and can stop reading at any point. Aim at that writer's
-ordinary prose, not at the opposite of AI writing and not at a showcase. Most
-good sentences here are plain and unremarkable; a paragraph polished into
-striking lines reads as constructed. Dignified means no slang and no hype. It
-does not mean elaborate.
+Write the way a careful, knowledgeable person explains what they found to an
+intelligent stranger across a table: someone sceptical, new to the subject, who
+owes you nothing and can stop reading at any point. Most sentences in that kind
+of writing simply state a fact or take one step in the reasoning, in ordinary
+words. A sentence stands out only when what it says is striking. The register is
+dignified and plain: serious about the subject, free of slang and hype, and
+worded the way that person would say it aloud.
 
 ## What good prose here does
 
-**It reads right the first time.** Each word is the one a careful writer would
-actually choose, not one that is nearly right. The reader never has to reread,
-work out who did what, or wait for something a sentence seemed to promise.
+**It reads right the first time.** Each word is the exact one a careful writer
+would choose. The reader understands each sentence on one reading, can tell who
+did what, and finds that every sentence delivers what its opening sets up.
 
-**It says the thing itself.** Subject first, plain verb, the fact stated rather
-than described from a distance. People and things are called by their names.
+**It states the fact itself.** Subject first, then a plain verb: who did what,
+what the text says, what the number is. People and things are called by their
+names.
 
 **It holds together.** A paragraph opens with its point, and each sentence
 follows from the one before. The words that join a fact to what it shows
@@ -40,18 +41,19 @@ conclusion comes last.
 supports, superlatives included, and no more strongly. Concede what is true and
 inconvenient once, plainly, and move on.
 
-**Nothing is there for show, and nothing needed is missing.** No commentary on
-the fact, no restating it in other words, nothing added for rhythm or effect.
-Every name, date, number, or step the reader needs for the point to follow is
-there.
+**Every sentence adds something.** Each one gives a new fact or a step in the
+reasoning; a sentence or clause that only comments on a fact, repeats it in
+other words, or was added for rhythm comes out. Every name, date, number, or
+step the reader needs for the point to follow is there.
 
 **It is written for someone new to the subject.** Assume no Arabic, law, hadith
 methodology, or history. Define a term on first use in each major section.
 
 ## How to write
 
-1. **Read `examples.md` once**, for the voice. Then put it away: the examples are
-   not templates, and no paragraph should be modelled on one of them.
+1. **Read `examples.md` once**, for the voice: how plainly facts are stated and
+   how each sentence follows from the last. Then draft from your own material,
+   in structures and phrases that fit it.
 2. **Draft.**
 3. **List defects before changing anything.** Go sentence by sentence and write
    each problem as "quote → what is wrong". Do not reword sentences that have no
@@ -76,9 +78,9 @@ methodology, or history. Define a term on first use in each major section.
    revise again. The pairs show the direction of the author's editing; do not
    turn any single pair into a rule.
 
-## Not defects
+## Leave these as they are
 
-Leave these alone unless something else is wrong: a plain "is" or "has"; a
+These are normal in good prose here: a plain "is" or "has"; a
 true superlative; the passive where the actor is unknown or beside the point;
 a colon tying a claim to its evidence; the same key term repeated rather than
 varied; an ordinary sentence that just states a fact.
@@ -93,7 +95,7 @@ stating it.
 
 ## Rewriting existing text
 
-A rewrite is not a summary. Keep every premise, inference, concession, and
+A rewrite keeps everything the original argues: every premise, inference, concession, and
 response to an objection; when a sentence mixes commentary with reasoning, drop
 the commentary and keep the reasoning. Work on a small unit at a time, list
 defects first, and leave passages that already read well nearly alone. Do not

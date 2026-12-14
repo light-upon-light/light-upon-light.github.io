@@ -3,9 +3,8 @@
 Four stretches of the site's prose, copied as they stand, ordinary sentences
 included. Read them once before you draft, for the voice: how plainly facts are
 stated, how little is said about them, how each sentence picks up from the one
-before, and how unremarkable most sentences are. Then put them away. They are
-not templates: do not model a paragraph on one of them, reuse their sentence
-shapes, or borrow their phrases.
+before, and how most sentences simply state a fact. Then write your own section
+from your own material, in structures and phrases that fit it.
 
 ## From a summary of the Qur'an's case
 
